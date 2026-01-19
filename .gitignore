@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Data
+dataset-for-task2/
+
+# Training outputs (Model checkpoints, logs)
+outputs_kfold/
+
+# Evaluation Results
+*.csv
+
+# Virtual Environments
+venv/
+.env/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
